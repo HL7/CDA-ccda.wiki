@@ -4,6 +4,8 @@ Welcome to the cda-ccda-2.2 wiki!
 
 ### Section.entry slices on observation, organizer, etc.
 
+The important part about this pattern is the discriminator on `Section.entry`. The discriminator is based on the existence (`exists`) of any (`*`) child element (ex: `observation`, `organizer`, `medicationStatement`, etc.)
+
 ```xml
 <element id="Section.entry">
     <path value="Section.entry"/>
