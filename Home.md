@@ -4,7 +4,7 @@ Welcome to the cda-ccda-2.2 wiki!
 
 ### Section.entry slices on observation, organizer, etc.
 
-```
+```xml
 <element id="Section.entry">
     <path value="Section.entry"/>
     <slicing>
